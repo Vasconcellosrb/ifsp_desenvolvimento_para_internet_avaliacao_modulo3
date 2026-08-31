@@ -1,0 +1,28 @@
+/* Personalizações sobre o Bootstrap nativo */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+}
+
+/* Tratamento de imagem para não distorcer o Carrossel */
+.img-banner {
+    height: 450px;
+    object-fit: cover;
+}
+
+/* Melhora a legibilidade dos textos no Carrossel */
+.box-legenda {
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Efeito nas coleções */
+.card-acervo {
+    transition: transform 0.3s ease-in-out;
+}
+
+.card-acervo:hover {
+    transform: translateY(-8px);
+    background-color: #f8f9fa;
+}
